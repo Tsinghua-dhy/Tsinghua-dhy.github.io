@@ -77,6 +77,7 @@ if __name__ == '__main__':
 
     html = (out / 'index.html').read_text(encoding='utf-8')
     html = html[:html.index('<title>')] + '''<title>Weitao Li (李伟韬) | Tsinghua University · 清华大学</title>
+<meta name="msvalidate.01" content="52DB7352BCB19BD01B6840C49E834836" />
 <meta name="google-site-verification" content="vN5mtaw-CtBMD6A_73nWGjzI1fXMilZ4NiY0pUvYp0Q" />
 <meta name="description" content="Weitao Li (李伟韬), PhD student in Computer Science at Tsinghua University. 李伟韬，清华大学计算机系博士研究生，研究高质量数据生成、医疗大模型、RAG 系统与智能体后训练。">
 <link rel="canonical" href="https://tsinghua-dhy.github.io/">
